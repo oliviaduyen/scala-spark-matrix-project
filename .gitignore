@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# Build artifacts
+target/
+examples/target/
+
+# Spark output folders
+output/
+examples/output/
+
+# Logs and temp files
+*.log
+*.tmp
